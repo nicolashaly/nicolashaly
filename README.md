@@ -1,6 +1,6 @@
 ## Nicolas Haly Arroyo
 
-Desarrollador backend junior en Santiago, Chile. Construyo APIs REST con Python (FastAPI) y Node.js (Express), con PostgreSQL, Docker, pruebas automáticas e integración continua en GitHub Actions.
+Desarrollador backend en Santiago, Chile. Construyo APIs REST con Python (FastAPI) y Node.js (Express), con PostgreSQL, Docker, pruebas automáticas e integración continua en GitHub Actions.
 
 ### Proyectos
 
